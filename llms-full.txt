@@ -1,0 +1,133 @@
+# HUSSL (H∪SSL)
+
+> HUSSL is the Hardware and System Security Lab at IIIT-Bangalore (International Institute of Information Technology Bangalore).
+
+Founded by Dr. Pranesh Santikellur, Assistant Professor (pranesh [dot] santikellur [at] iiitb [dot] ac [dot] in).
+
+## Research areas
+- Hardware security: PUFs, side-channel security, TEEs and TPMs
+- System security: firmware security, eBPF
+- Edge AI and security: backdoor and adversarial attacks
+
+## Topic definitions
+- Hardware security: Hardware security protects chips and devices at the physical and architectural level. Our topics are physically unclonable functions (PUFs) for device authentication, side-channel security covering leakage through timing, caches and performance counters, and trusted hardware: Trusted Execution Environments (TEEs) and Trusted Platform Modules (TPMs).
+- System security: System security protects the low-level software that runs on the hardware. Our topics are firmware security and eBPF, the technology for running sandboxed programs inside the operating system kernel.
+- Edge AI and security: Edge AI security concerns machine learning models running on devices. Our topics are backdoor attacks, where hidden behaviour is planted in a model, and adversarial attacks, where crafted inputs cause wrong predictions.
+
+
+## Home (https://hussl-iiitb.github.io/)
+Hardware ∪ System Security Lab, IIIT-Bangalore
+About
+H∪SSL (HUSSL) at IIIT-Bangalore pursues research and development in hardware security and system security, addressing problems in these areas both independently and interdependently. The ∪ in our name denotes the union of hardware security and system security.
+We address diverse hardware and system security challenges using analytical and simulation frameworks, AI/ML techniques, and hardware-in-the-loop experimental validation.
+Research areas
+Diagram of HUSSL research areas and their sub-areas
+Hardware Security
+Physically Unclonable Functions (PUFs)Side-channel securityTrusted Execution Environments (TEEs) and Trusted Platform Modules (TPMs)
+System Security
+Firmware securityeBPF
+Edge AI and Security
+Backdoor attacksAdversarial attacks
+Selected publications
+P. Santikellur, A. Dutta and R. S. Chakraborty, “HPC-VAD: Hardware Performance Counter based Side-channel Analysis for Voice Activity Detection in Automatic Speech Recognition using Multi-scale Signed Recurrence Plots,” accepted in IEEE Computer Society Annual Symposium on VLSI (ISVLSI), 2026.
+P. Santikellur and R. S. Chakraborty, “Correlation Integral-Based Intrinsic Dimension: A Deep-Learning-Assisted Empirical Metric to Estimate the Robustness of Physically Unclonable Functions to Modeling Attacks,” IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems, vol. 41, no. 10, pp. 3216–3227, 2022.
+P. Santikellur and R. S. Chakraborty, Deep Learning for Computational Problems in Hardware Security: Modeling Attacks on Strong Physically Unclonable Function Circuits, Studies in Computational Intelligence, vol. 1052. Singapore: Springer, 2023, doi: 10.1007/978-981-19-4017-0.
+All publications →
+
+## Recent Research (https://hussl-iiitb.github.io/research.html)
+Recent Research
+Research areas
+Diagram of HUSSL research areas and their sub-areas
+Hardware Security
+Physically Unclonable Functions (PUFs)Side-channel securityTrusted Execution Environments (TEEs) and Trusted Platform Modules (TPMs)
+System Security
+Firmware securityeBPF
+Edge AI and Security
+Backdoor attacksAdversarial attacks
+International conferences
+P. Santikellur, A. Dutta and R. S. Chakraborty, “HPC-VAD: Hardware Performance Counter based Side-channel Analysis for Voice Activity Detection in Automatic Speech Recognition using Multi-scale Signed Recurrence Plots,” accepted in IEEE Computer Society Annual Symposium on VLSI (ISVLSI), 2026.
+P. Santikellur, R. Mukherjee and R. S. Chakraborty, “APUF-BNN: An Automated Framework for Efficient Combinational Logic Based Implementation of Arbiter PUF through Binarized Neural Network,” ACM Great Lakes Symposium on VLSI (GLSVLSI), pp. 89–94, 2021.
+P. Santikellur, Lakshya, S. R. Prakash and R. S. Chakraborty, “A Computationally Efficient Tensor Regression Network based Modeling Attack on XOR APUF,” Asian Hardware Oriented Security and Trust Symposium (AsianHOST), pp. 1–6, 2019.
+V. S. Balijabudda, D. Thapar, P. Santikellur, R. S. Chakraborty and I. Chakrabarti, “Design of a Chaotic Oscillator based Model Building Attack Resistant Arbiter PUF,” Asian Hardware Oriented Security and Trust Symposium (AsianHOST), pp. 1–6, 2019.
+U. Chatterjee, P. Santikellur, R. Sadhukhan, V. Govindan, D. Mukhopadhyay and R. S. Chakraborty, “United We Stand: A Threshold Signature Scheme for Identifying Outliers in PLCs,” Design Automation Conference (DAC), 2019.
+Journals
+P. Santikellur, M. Buddhanoy, S. Sakib, B. Ray and R. S. Chakraborty, “A Shared Page-Aware Machine Learning Assisted Method for Predicting and Improving Multi-Level Cell NAND Flash Memory Life Expectancy,” Microelectronics Reliability, vol. 140, art. 114867, 2023.
+P. Santikellur and R. S. Chakraborty, “Correlation Integral-Based Intrinsic Dimension: A Deep-Learning-Assisted Empirical Metric to Estimate the Robustness of Physically Unclonable Functions to Modeling Attacks,” IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems, vol. 41, no. 10, pp. 3216–3227, 2022.
+S. Chattopadhyay, P. Santikellur, R. S. Chakraborty, J. Mathew and M. Ottavi, “A Conditionally Chaotic Physically Unclonable Function Design Framework with High Reliability,” ACM Transactions on Design Automation of Electronic Systems, vol. 26, no. 6, 2021.
+P. Santikellur and R. S. Chakraborty, “A Computationally Efficient Tensor Regression Network-Based Modeling Attack on XOR Arbiter PUF and Its Variants,” IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems, vol. 40, no. 6, pp. 1197–1206, 2021.
+V. Govindan, R. S. Chakraborty, P. Santikellur and A. K. Chaudhary, “A Hardware Trojan Attack on FPGA-based Cryptographic Key Generation: Impact and Detection,” Journal of Hardware and Systems Security, vol. 2, no. 3, pp. 225–239, 2018.
+Books
+S. Roy, P. Santikellur and R. S. Chakraborty, Machine Learning and Deep Learning Meet Computer Networks, 1st ed. Cham, Switzerland: Springer, 2027, to be published, doi: 10.1007/978-3-032-30748-4.
+P. Santikellur and R. S. Chakraborty, Deep Learning for Computational Problems in Hardware Security: Modeling Attacks on Strong Physically Unclonable Function Circuits, Studies in Computational Intelligence, vol. 1052. Singapore: Springer, 2023, doi: 10.1007/978-981-19-4017-0.
+Book chapters
+P. Santikellur, R. S. Chakraborty and S. Bhunia, “Hardware IP Protection Using Register Transfer Level Locking and Obfuscation of Control and Data Flow,” in S. Katkoori and S. A. Islam (eds.), Behavioral Synthesis for Hardware Security. Springer, 2022, pp. 57–69, doi: 10.1007/978-3-030-78841-4_4.
+Chapters by P. Santikellur and R. S. Chakraborty in Deep Learning for Computational Problems in Hardware Security (Springer, 2023):
+“Introduction to Machine Learning for Hardware Security,” pp. 1–7.
+“Physically Unclonable Functions,” pp. 9–22.
+“Machine-Learning Basics,” pp. 23–34.
+“Modeling Attacks on PUF,” pp. 35–53.
+“Improved Modeling Attack on PUFs based on Tensor Regression Network,” pp. 55–69.
+“Combinational Logic-Based Implementation of PUF,” pp. 71–82.
+“Conclusion,” pp. 83–84.
+
+## People (https://hussl-iiitb.github.io/people.html)
+People
+Faculty
+Photo
+Dr. Pranesh Santikellur
+Assistant Professor, IIIT-BangaloreFaculty page (https://www.iiitb.ac.in/faculty/pranesh-santikellur) · Google Scholar (https://scholar.google.com/citations?hl=en&user=rKaq8lcAAAAJ)
+PhD in Computer Science and Engineering from IIT Kharagpur, on modelling attacks on physically unclonable functions. Previously a senior embedded security researcher at the Technology Innovation Institute, Abu Dhabi, and before the PhD a firmware engineer in Bangalore.
+Research interests: hardware security, embedded system security and ML systems.
+Students
+Macwan Darell Suhrudkumar
+Cache-timing side-channel attack on AES-128
+A cache-timing side-channel lab that uses Flush+Reload to recover a round key from a T-table based AES-128 implementation on x86.
+GitHub (https://github.com/macwandarell/Cache-Based-Attack-on-AES-128)
+Siddharth Sivakumar
+Spectre attacks on x86
+Proof-of-concept Spectre variant 1 and variant 2 attacks on x86 processors, with related experiments.
+GitHub (https://github.com/Siddhpro/spectre-on-x86/)
+Rishi K
+Out-of-order execution with Tomasulo's algorithm
+An out-of-order execution engine based on Tomasulo's algorithm.
+GitHub (https://github.com/Rishi-Kolkundkar/Modified_RISC_Processor)
+More will be uploaded soon.
+
+## Demos (https://hussl-iiitb.github.io/demos.html)
+Demos
+Demo 1
+Video: to be uploaded
+
+## Collaborate (https://hussl-iiitb.github.io/collaborate.html)
+Fund or collaborate on a project
+We welcome research proposals and partnerships with industry, government agencies and research organisations working on hardware security, system security and Edge AI security.
+Project areas
+Device authentication and trusted hardware
+Physically unclonable functions and their resistance to modelling attacks, Trusted Execution Environments and Trusted Platform Modules.
+Side-channel analysis
+Studying leakage through caches, timing and performance counters, and ways to detect or reduce it.
+Firmware and operating system security
+Security of firmware, and of eBPF in the operating system kernel.
+Security of AI on edge devices
+Backdoor and adversarial attacks on models that run on devices, and defences against them.
+Ways to work together
+Sponsored research projects
+Joint proposals to funding agencies
+Industry-defined problems for research
+Support for lab equipment or software
+Terms are arranged through the institute. See also how to contribute to IIIT-Bangalore (https://www.iiitb.ac.in/donatecontribute).
+Start a conversation
+Email Dr. Pranesh Santikellur at pranesh [dot] santikellur [at] iiitb [dot] ac [dot] in with a short description of the problem, the expected outcome and the timeline.
+
+## Contact (https://hussl-iiitb.github.io/contact.html)
+Contact
+Open positions
+Note: If you are an IIIT-B student planning to apply for a Project Elective (PE), kindly look into the page with the list of topics (link to be added). For a Research Elective, please email me or meet me at my office.
+Internship positionsSee the institute's summer internship page (https://iiitb.ac.in/summer-internship) for calls and eligibility.
+MS by ResearchApply through the research admissions portal (https://pravesh.iiitb.net). Admission questions: research.admissions@iiitb.ac.in.
+Ph.D.Apply through the research admissions portal (https://pravesh.iiitb.net). Admission questions: research.admissions@iiitb.ac.in.
+Postdoctoral positionsEmail your CV, research interests and GitHub link to the faculty member below.
+Faculty contact
+Name: Dr. Pranesh Santikellur
+Email: pranesh [dot] santikellur [at] iiitb [dot] ac [dot] in
+IIIT-Bangalore, 26/C, Electronics City Phase 1, Hosur Road, Bengaluru 560100, India

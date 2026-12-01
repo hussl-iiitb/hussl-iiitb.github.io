@@ -1,0 +1,31 @@
+# HUSSL (H∪SSL)
+
+> HUSSL is the Hardware and System Security Lab at IIIT-Bangalore (International Institute of Information Technology Bangalore).
+
+Founded by Dr. Pranesh Santikellur, Assistant Professor (pranesh [dot] santikellur [at] iiitb [dot] ac [dot] in).
+
+## Research areas
+- Hardware security: PUFs, side-channel security, TEEs and TPMs
+- System security: firmware security, eBPF
+- Edge AI and security: backdoor and adversarial attacks
+
+## Topic definitions
+- Hardware security: Hardware security protects chips and devices at the physical and architectural level. Our topics are physically unclonable functions (PUFs) for device authentication, side-channel security covering leakage through timing, caches and performance counters, and trusted hardware: Trusted Execution Environments (TEEs) and Trusted Platform Modules (TPMs).
+- System security: System security protects the low-level software that runs on the hardware. Our topics are firmware security and eBPF, the technology for running sandboxed programs inside the operating system kernel.
+- Edge AI and security: Edge AI security concerns machine learning models running on devices. Our topics are backdoor attacks, where hidden behaviour is planted in a model, and adversarial attacks, where crafted inputs cause wrong predictions.
+
+## Pages
+- [Home](https://hussl-iiitb.github.io/): about the lab, research areas and selected publications
+- [Recent Research](https://hussl-iiitb.github.io/research.html): research areas and publications
+- [People](https://hussl-iiitb.github.io/people.html): faculty and students
+- [Demos](https://hussl-iiitb.github.io/demos.html): demonstration videos
+- [Contact](https://hussl-iiitb.github.io/contact.html): open positions and faculty contact
+- [Collaborate](https://hussl-iiitb.github.io/collaborate.html): sponsored research, joint proposals and how to start
+
+## Student projects
+- [Cache-timing side-channel attack on AES-128](https://github.com/macwandarell/Cache-Based-Attack-on-AES-128): Macwan Darell Suhrudkumar
+- [Spectre attacks on x86](https://github.com/Siddhpro/spectre-on-x86/): Siddharth Sivakumar
+- [Out-of-order execution with Tomasulo's algorithm](https://github.com/Rishi-Kolkundkar/Modified_RISC_Processor): Rishi K
+
+## Full text
+- [All page text](https://hussl-iiitb.github.io/llms-full.txt)

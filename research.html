@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hardware, System and AI Security Research | HUSSL, IIIT-Bangalore</title>
+<meta name="description" content="Research and publications on PUFs, side-channel security, TEEs and TPMs, firmware security, eBPF, backdoor and adversarial attacks on Edge AI.">
+<link rel="canonical" href="https://hussl-iiitb.github.io/research.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hardware, System and AI Security Research | HUSSL, IIIT-Bangalore">
+<meta property="og:description" content="Research and publications on PUFs, side-channel security, TEEs and TPMs, firmware security, eBPF, backdoor and adversarial attacks on Edge AI.">
+<meta property="og:url" content="https://hussl-iiitb.github.io/research.html">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@context": "https://schema.org",
+   "@type": "ResearchOrganization",
+   "@id": "https://hussl-iiitb.github.io/#lab",
+   "name": "HUSSL",
+   "alternateName": [
+    "H∪SSL",
+    "Hardware and System Security Lab",
+    "Hardware ∪ System Security Lab"
+   ],
+   "url": "https://hussl-iiitb.github.io/",
+   "logo": "https://hussl-iiitb.github.io/assets/icon.svg",
+   "description": "HUSSL is the Hardware and System Security Lab at IIIT-Bangalore.",
+   "parentOrganization": {
+    "@type": "CollegeOrUniversity",
+    "name": "International Institute of Information Technology Bangalore",
+    "alternateName": [
+     "IIIT-Bangalore",
+     "IIITB"
+    ],
+    "url": "https://www.iiitb.ac.in/"
+   },
+   "knowsAbout": [
+    "Hardware security",
+    "Physically unclonable functions",
+    "Side-channel security",
+    "Trusted Platform Modules",
+    "System security",
+    "Firmware security",
+    "eBPF",
+    "Trusted Execution Environments",
+    "Edge AI security",
+    "Backdoor attacks",
+    "Adversarial attacks"
+   ],
+   "member": [
+    {
+     "@type": "Person",
+     "@id": "https://hussl-iiitb.github.io/people.html#pranesh-santikellur",
+     "name": "Pranesh Santikellur",
+     "honorificPrefix": "Dr.",
+     "jobTitle": "Assistant Professor",
+     "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "International Institute of Information Technology Bangalore"
+     },
+     "url": "https://www.iiitb.ac.in/faculty/pranesh-santikellur",
+     "sameAs": [
+      "https://scholar.google.com/citations?hl=en&user=rKaq8lcAAAAJ"
+     ]
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://hussl-iiitb.github.io/#website",
+   "url": "https://hussl-iiitb.github.io/",
+   "name": "HUSSL",
+   "alternateName": [
+    "H∪SSL",
+    "Hardware and System Security Lab"
+   ],
+   "publisher": {
+    "@id": "https://hussl-iiitb.github.io/#lab"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://hussl-iiitb.github.io/research.html",
+   "url": "https://hussl-iiitb.github.io/research.html",
+   "name": "Hardware, System and AI Security Research | HUSSL, IIIT-Bangalore",
+   "description": "Research and publications on PUFs, side-channel security, TEEs and TPMs, firmware security, eBPF, backdoor and adversarial attacks on Edge AI.",
+   "dateModified": "2026-12-01",
+   "isPartOf": {
+    "@id": "https://hussl-iiitb.github.io/#website"
+   },
+   "about": {
+    "@id": "https://hussl-iiitb.github.io/#lab"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://hussl-iiitb.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Recent Research",
+     "item": "https://hussl-iiitb.github.io/research.html"
+    }
+   ]
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "HPC-VAD: Hardware Performance Counter based Side-channel Analysis for Voice Activity Detection in Automatic Speech Recognition using Multi-scale Signed Recurrence Plots",
+   "author": [
+    {
+     "@type": "Person",
+     "name": "P. Santikellur"
+    },
+    {
+     "@type": "Person",
+     "name": "A. Dutta"
+    },
+    {
+     "@type": "Person",
+     "name": "R. S. Chakraborty"
+    }
+   ],
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "IEEE Computer Society Annual Symposium on VLSI (ISVLSI)"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "APUF-BNN: An Automated Framework for Efficient Combinational Logic Based Implementation of Arbiter PUF through Binarized Neural Network",
+   "author": [
+    {
+     "@type": "Person",
+     "name": "P. Santikellur"
+    },
+    {
+     "@type": "Person",
+     "name": "R. Mukherjee"
+    },
+    {
+     "@type": "Person",
+     "name": "R. S. Chakraborty"
+    }
+   ],
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "ACM Great Lakes Symposium on VLSI (GLSVLSI)"
+   },
+   "datePublished": "2021"
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "A Computationally Efficient Tensor Regression Network based Modeling Attack on XOR APUF",
+   "author": [
+    {
+     "@type": "Person",
+     "name": "P. Santikellur"
+    },
+    {
+     "@type": "Person",
+     "name": "Lakshya"
+    },
+    {
+     "@type": "Person",
+     "name": "S. R. Prakash"
+    },
+    {
+     "@type": "Person",
+     "name": "R. S. Chakraborty"
+    }
+   ],
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Asian Hardware Oriented Security and Trust Symposium (AsianHOST)"
+   },
+   "datePublished": "2019"
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "Design of a Chaotic Oscillator based Model Building Attack Resistant Arbiter PUF",
+   "author": [
+    {
+     "@type": "Person",
+     "name": "V. S. Balijabudda"
+    },
+    {
+     "@type": "Person",
+     "name": "D. Thapar"
+    },
+    {
+     "@type": "Person",
+     "name": "P. Santikellur"
+    },
+    {
+     "@type": "Person",
+     "name": "R. S. Chakraborty"
+    },
+    {
+     "@type": "Person",
+     "name": "I. Chakrabarti"
+    }
+   ],
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Asian Hardware Oriented Security and Trust Symposium (AsianHOST)"
+   },
+   "datePublished": "2019"
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "United We Stand: A Threshold Signature Scheme for Identifying Outliers in PLCs",
+   "author": [
+    {
+     "@type": "Person",
+     "name": "U. Chatterjee"
+    },
+    {
+     "@type": "Person",
+     "name": "P. Santikellur"
+    },
+    {
+     "@type": "Person",
+     "name": "R. Sadhukhan"
+    },
+    {
+     "@type": "Person",
+     "name": "V. Govindan"
+    },
+    {
+     "@type": "Person",
+     "name": "D. Mukhopadhyay"
+    },
+    {
+     "@type": "Person",
+     "name": "R. S. Chakraborty"
+    }
+   ],
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Design Automation Conference (DAC)"
+   },
+   "datePublished": "2019"
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "A Shared Page-Aware Machine Learning Assisted Method for Predicting and Improving Multi-Level Cell NAND Flash Memory Life Expectancy",
+   "author": [
+    {
+     "@type": "Person",
+     "name": "P. Santikellur"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Buddhanoy"
+    },
+    {
+     "@type": "Person",
+     "name": "S. Sakib"
+    },
+    {
+     "@type": "Person",
+     "name": "B. Ray"
+    },
+    {
+     "@type": "Person",
+     "name": "R. S. Chakraborty"
+    }
+   ],
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Microelectronics Reliability"
+   },
+   "datePublished": "2023"
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "Correlation Integral-Based Intrinsic Dimension: A Deep-Learning-Assisted Empirical Metric to Estimate the Robustness of Physically Unclonable Functions to Modeling Attacks",
+   "author": [
+    {
+     "@type": "Person",
+     "name": "P. Santikellur"
+    },
+    {
+     "@type": "Person",
+     "name": "R. S. Chakraborty"
+    }
+   ],
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems"
+   },
+   "datePublished": "2022"
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "A Conditionally Chaotic Physically Unclonable Function Design Framework with High Reliability",
+   "author": [
+    {
+     "@type": "Person",
+     "name": "S. Chattopadhyay"
+    },
+    {
+     "@type": "Person",
+     "name": "P. Santikellur"
+    },
+    {
+     "@type": "Person",
+     "name": "R. S. Chakraborty"
+    },
+    {
+     "@type": "Person",
+     "name": "J. Mathew"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Ottavi"
+    }
+   ],
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "ACM Transactions on Design Automation of Electronic Systems"
+   },
+   "datePublished": "2021"
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "A Computationally Efficient Tensor Regression Network-Based Modeling Attack on XOR Arbiter PUF and Its Variants",
+   "author": [
+    {
+     "@type": "Person",
+     "name": "P. Santikellur"
+    },
+    {
+     "@type": "Person",
+     "name": "R. S. Chakraborty"
+    }
+   ],
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems"
+   },
+   "datePublished": "2021"
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "A Hardware Trojan Attack on FPGA-based Cryptographic Key Generation: Impact and Detection",
+   "author": [
+    {
+     "@type": "Person",
+     "name": "V. Govindan"
+    },
+    {
+     "@type": "Person",
+     "name": "R. S. Chakraborty"
+    },
+    {
+     "@type": "Person",
+     "name": "P. Santikellur"
+    },
+    {
+     "@type": "Person",
+     "name": "A. K. Chaudhary"
+    }
+   ],
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Journal of Hardware and Systems Security"
+   },
+   "datePublished": "2018"
+  },
+  {
+   "@type": "Book",
+   "name": "Machine Learning and Deep Learning Meet Computer Networks",
+   "author": [
+    {
+     "@type": "Person",
+     "name": "S. Roy"
+    },
+    {
+     "@type": "Person",
+     "name": "P. Santikellur"
+    },
+    {
+     "@type": "Person",
+     "name": "R. S. Chakraborty"
+    }
+   ],
+   "sameAs": "https://doi.org/10.1007/978-3-032-30748-4"
+  },
+  {
+   "@type": "Book",
+   "name": "Deep Learning for Computational Problems in Hardware Security: Modeling Attacks on Strong Physically Unclonable Function Circuits",
+   "author": [
+    {
+     "@type": "Person",
+     "name": "P. Santikellur"
+    },
+    {
+     "@type": "Person",
+     "name": "R. S. Chakraborty"
+    }
+   ],
+   "datePublished": "2023",
+   "sameAs": "https://doi.org/10.1007/978-981-19-4017-0"
+  },
+  {
+   "@type": "Chapter",
+   "name": "Hardware IP Protection Using Register Transfer Level Locking and Obfuscation of Control and Data Flow",
+   "author": [
+    {
+     "@type": "Person",
+     "name": "P. Santikellur"
+    },
+    {
+     "@type": "Person",
+     "name": "R. S. Chakraborty"
+    },
+    {
+     "@type": "Person",
+     "name": "S. Bhunia"
+    }
+   ],
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Behavioral Synthesis for Hardware Security"
+   },
+   "datePublished": "2022",
+   "sameAs": "https://doi.org/10.1007/978-3-030-78841-4_4"
+  }
+ ]
+}
+</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:site_name" content="HUSSL, IIIT-Bangalore">
+<meta property="og:image" content="https://hussl-iiitb.github.io/assets/social.png">
+<meta property="og:image:alt" content="HUSSL, Hardware and System Security Lab, IIIT-Bangalore">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img class="chip" src="assets/icon.svg" alt=""><span><img class="word" src="assets/word.svg" alt="H∪SSL (HUSSL)">IIIT-Bangalore</span></a>
+    <nav aria-label="Main"><a href="index.html">Home</a><a href="research.html" aria-current="page">Recent Research</a><a href="people.html">People</a><a href="demos.html">Demos</a><a href="collaborate.html">Collaborate</a><a href="contact.html">Contact</a></nav>
+  </div>
+</header>
+<main>
+<section id="areas">
+  <div class="wrap">
+    <h1>Recent Research</h1>
+    <h2>Research areas</h2>
+    <img class="diagram" src="assets/research-areas.svg" alt="Diagram of HUSSL research areas and their sub-areas">
+    <div class="areas-text">
+      <h3>Hardware Security</h3>
+      <ul><li>Physically Unclonable Functions (PUFs)</li><li>Side-channel security</li><li>Trusted Execution Environments (TEEs) and Trusted Platform Modules (TPMs)</li></ul>
+      <h3>System Security</h3>
+      <ul><li>Firmware security</li><li>eBPF</li></ul>
+      <h3>Edge AI and Security</h3>
+      <ul><li>Backdoor attacks</li><li>Adversarial attacks</li></ul>
+    </div>
+  </div>
+</section>
+<section id="publications">
+  <div class="wrap">
+    <h2>International conferences</h2>
+    <ul>
+      <!-- To add a paper: copy one whole line below and change the text. -->
+      <li>P. Santikellur, A. Dutta and R. S. Chakraborty, “HPC-VAD: Hardware Performance Counter based Side-channel Analysis for Voice Activity Detection in Automatic Speech Recognition using Multi-scale Signed Recurrence Plots,” accepted in <cite>IEEE Computer Society Annual Symposium on VLSI (ISVLSI)</cite>, 2026.</li>
+      <li>P. Santikellur, R. Mukherjee and R. S. Chakraborty, “APUF-BNN: An Automated Framework for Efficient Combinational Logic Based Implementation of Arbiter PUF through Binarized Neural Network,” <cite>ACM Great Lakes Symposium on VLSI (GLSVLSI)</cite>, pp. 89–94, 2021.</li>
+      <li>P. Santikellur, Lakshya, S. R. Prakash and R. S. Chakraborty, “A Computationally Efficient Tensor Regression Network based Modeling Attack on XOR APUF,” <cite>Asian Hardware Oriented Security and Trust Symposium (AsianHOST)</cite>, pp. 1–6, 2019.</li>
+      <li>V. S. Balijabudda, D. Thapar, P. Santikellur, R. S. Chakraborty and I. Chakrabarti, “Design of a Chaotic Oscillator based Model Building Attack Resistant Arbiter PUF,” <cite>Asian Hardware Oriented Security and Trust Symposium (AsianHOST)</cite>, pp. 1–6, 2019.</li>
+      <li>U. Chatterjee, P. Santikellur, R. Sadhukhan, V. Govindan, D. Mukhopadhyay and R. S. Chakraborty, “United We Stand: A Threshold Signature Scheme for Identifying Outliers in PLCs,” <cite>Design Automation Conference (DAC)</cite>, 2019.</li>
+    </ul>
+    <h2>Journals</h2>
+    <ul>
+      <li>P. Santikellur, M. Buddhanoy, S. Sakib, B. Ray and R. S. Chakraborty, “A Shared Page-Aware Machine Learning Assisted Method for Predicting and Improving Multi-Level Cell NAND Flash Memory Life Expectancy,” <cite>Microelectronics Reliability</cite>, vol. 140, art. 114867, 2023.</li>
+      <li>P. Santikellur and R. S. Chakraborty, “Correlation Integral-Based Intrinsic Dimension: A Deep-Learning-Assisted Empirical Metric to Estimate the Robustness of Physically Unclonable Functions to Modeling Attacks,” <cite>IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems</cite>, vol. 41, no. 10, pp. 3216–3227, 2022.</li>
+      <li>S. Chattopadhyay, P. Santikellur, R. S. Chakraborty, J. Mathew and M. Ottavi, “A Conditionally Chaotic Physically Unclonable Function Design Framework with High Reliability,” <cite>ACM Transactions on Design Automation of Electronic Systems</cite>, vol. 26, no. 6, 2021.</li>
+      <li>P. Santikellur and R. S. Chakraborty, “A Computationally Efficient Tensor Regression Network-Based Modeling Attack on XOR Arbiter PUF and Its Variants,” <cite>IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems</cite>, vol. 40, no. 6, pp. 1197–1206, 2021.</li>
+      <li>V. Govindan, R. S. Chakraborty, P. Santikellur and A. K. Chaudhary, “A Hardware Trojan Attack on FPGA-based Cryptographic Key Generation: Impact and Detection,” <cite>Journal of Hardware and Systems Security</cite>, vol. 2, no. 3, pp. 225–239, 2018.</li>
+    </ul>
+    <h2>Books</h2>
+    <ul>
+      <li>S. Roy, P. Santikellur and R. S. Chakraborty, <cite>Machine Learning and Deep Learning Meet Computer Networks</cite>, 1st ed. Cham, Switzerland: Springer, 2027, to be published, doi: 10.1007/978-3-032-30748-4.</li>
+      <li>P. Santikellur and R. S. Chakraborty, <cite>Deep Learning for Computational Problems in Hardware Security: Modeling Attacks on Strong Physically Unclonable Function Circuits</cite>, Studies in Computational Intelligence, vol. 1052. Singapore: Springer, 2023, doi: 10.1007/978-981-19-4017-0.</li>
+    </ul>
+    <h2>Book chapters</h2>
+    <ul>
+      <li>P. Santikellur, R. S. Chakraborty and S. Bhunia, “Hardware IP Protection Using Register Transfer Level Locking and Obfuscation of Control and Data Flow,” in S. Katkoori and S. A. Islam (eds.), <cite>Behavioral Synthesis for Hardware Security</cite>. Springer, 2022, pp. 57–69, doi: 10.1007/978-3-030-78841-4_4.</li>
+    </ul>
+    <p>Chapters by P. Santikellur and R. S. Chakraborty in <cite>Deep Learning for Computational Problems in Hardware Security</cite> (Springer, 2023):</p>
+    <ol>
+      <li>“Introduction to Machine Learning for Hardware Security,” pp. 1–7.</li>
+      <li>“Physically Unclonable Functions,” pp. 9–22.</li>
+      <li>“Machine-Learning Basics,” pp. 23–34.</li>
+      <li>“Modeling Attacks on PUF,” pp. 35–53.</li>
+      <li>“Improved Modeling Attack on PUFs based on Tensor Regression Network,” pp. 55–69.</li>
+      <li>“Combinational Logic-Based Implementation of PUF,” pp. 71–82.</li>
+      <li>“Conclusion,” pp. 83–84.</li>
+    </ol>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">H∪SSL (HUSSL), Hardware and System Security Lab, <a href="https://www.iiitb.ac.in/">IIIT-Bangalore</a><br>Last updated December 2026</div>
+</footer>
+</body>
+</html>
